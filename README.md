@@ -1,6 +1,6 @@
 # Karan Jakhar
 
-I'm the Founding Engineer at [Marvix AI](https://marvix.ai). I build AI tools for turning conversations into clinical notes and for checking what a model might have missed.
+Engineer. Curious about machines, minds, and meaning.
 
 ## Projects to try
 
